@@ -108,3 +108,6 @@ main > section:not(.hero)::before {
   content: ""; position: absolute; inset: 60px 0; z-index: -1;
   background: radial-gradient(closest-side, rgba(6, 7, 22, 0.85), transparent);
 }
+
+.lines { list-style: none; }
+.lines li { padding: 10px 0; border-bottom: 1px solid var(--line); max-width: 420px; }
